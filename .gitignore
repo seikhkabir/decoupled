@@ -1,0 +1,38 @@
+# Drupal
+web/sites/default/files/
+web/sites/default/settings.local.php
+web/sites/default/settings.php
+web/sites/*/settings.local.php
+
+# Node/Next.js
+node_modules/
+.next/
+out/
+dist/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Backup files
+*.backup
+*.sql
+*.tar
+*.gz
+
+# Keys
+backend/keys/

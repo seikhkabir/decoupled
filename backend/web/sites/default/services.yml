@@ -1,0 +1,20 @@
+parameters:
+  cors.config:
+    enabled: true
+    allowedOrigins:
+      - 'http://localhost:3000'
+      - 'https://*.vercel.app'
+      - 'http://headless-backend.ddev.site.ddev.site'
+    allowedMethods: ['GET', 'POST', 'PATCH', 'DELETE', 'OPTIONS']
+    allowedHeaders: ['Authorization', 'Content-Type', 'X-CSRF-Token', 'Accept']
+    exposedHeaders: ['X-CSRF-Token']
+    maxAge: 86400
+    supportsCredentials: false
+
+  jsonapi.configurable_resource_types: true
+  jsonapi.base_path: /api
+
+services:
+  cors.middleware:
+    class: Drupal\cors\CorsService
+    arguments: ['@config.factory', '@current_route_match']
